@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="tbGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56B4D8"/>
+      <stop offset="100%" stop-color="#92E61E"/>
+    </linearGradient>
+    <linearGradient id="tbChart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#56B4D8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#92E61E" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="dialGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#192A22"/>
+      <stop offset="100%" stop-color="#0B110E"/>
+    </radialGradient>
+  </defs>
+
+  <!-- App Canvas Background matching stock.jpg / joy.jpg -->
+  <rect width="960" height="600" fill="#F5F7F6"/>
+
+  <!-- Top App Bar -->
+  <rect width="960" height="58" fill="#FFFFFF"/>
+  <line x1="0" y1="58" x2="960" y2="58" stroke="#E6ECE9" stroke-width="1"/>
+  <!-- Brand icon + title -->
+  <rect x="28" y="14" width="30" height="30" rx="8" fill="#E85A3F"/>
+  <rect x="35" y="21" width="16" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="40" y="26" width="6" height="6" rx="1.5" fill="#E85A3F"/>
+  <text x="68" y="28" font-family="PingFang SC, Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#161B1F">打字搭子</text>
+  <text x="68" y="42" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#8A969C" letter-spacing="0.8">WATCHER / TYPING BUDDY</text>
+
+  <!-- Right status pills -->
+  <rect x="708" y="16" width="132" height="26" rx="13" fill="#EDF8F3" stroke="#C8E9DA"/>
+  <circle cx="722" cy="29" r="3.5" fill="#1B9E6E"/>
+  <text x="732" y="33" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="600" fill="#137A54">已连接本机键盘</text>
+  <rect x="850" y="16" width="82" height="26" rx="13" fill="#F3F6F5" stroke="#E3E9E6"/>
+  <text x="867" y="33" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="600" fill="#4C585F">运行中</text>
+
+  <!-- Page Title Row -->
+  <text x="28" y="96" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="22" font-weight="700" fill="#161B1F">击键节奏与联动控制台</text>
+  <text x="28" y="117" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" fill="#6B777F">实时捕捉你的打字速度与连击状态，让桌面的小沃同步点亮灯效并给出表情反馈。</text>
+
+  <!-- Primary Action Button top-right -->
+  <rect x="822" y="80" width="110" height="34" rx="10" fill="#FFFFFF" stroke="#DDE4E1"/>
+  <text x="849" y="101" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#161B1F">重置统计</text>
+
+  <!-- LEFT MAIN COLUMN (x=28, w=568) -->
+  <!-- Card 1: Live Typing Telemetry -->
+  <rect x="28" y="138" width="568" height="214" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="50" y="168" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">实时输入速度</text>
+  <rect x="504" y="150" width="70" height="24" rx="12" fill="#EDF8F3"/>
+  <text x="517" y="166" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11" font-weight="600" fill="#137A54">专注心流</text>
+
+  <!-- 3 KPI blocks -->
+  <text x="50" y="218" font-family="Inter, sans-serif" font-size="36" font-weight="800" fill="#161B1F">86</text>
+  <text x="102" y="216" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#76838A">WPM</text>
+  <text x="50" y="236" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11" fill="#7D8990">当前每分钟字数</text>
+
+  <line x1="184" y1="186" x2="184" y2="238" stroke="#EDF2EF" stroke-width="1"/>
+  <text x="206" y="218" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#161B1F">4,218</text>
+  <text x="206" y="236" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11" fill="#7D8990">今日累计击键</text>
+
+  <line x1="364" y1="186" x2="364" y2="238" stroke="#EDF2EF" stroke-width="1"/>
+  <text x="386" y="218" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#16805A">32</text>
+  <text x="428" y="216" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#16805A">连击</text>
+  <text x="386" y="236" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11" fill="#7D8990">连续输入节奏</text>
+
+  <!-- Rhythm sparkline chart -->
+  <path d="M50 326 L50 302 Q92 288 134 296 T218 276 T302 286 T386 262 T470 272 T572 254 L572 326 Z" fill="url(#tbChart)"/>
+  <path d="M50 302 Q92 288 134 296 T218 276 T302 286 T386 262 T470 272 T572 254" stroke="url(#tbGrad)" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="572" cy="254" r="5" fill="#92E61E" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Card 2: Trigger Rules -->
+  <rect x="28" y="368" width="568" height="204" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="50" y="398" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">表情与底座灯效联动</text>
+
+  <!-- Rule Row 1 -->
+  <text x="50" y="432" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#161B1F">高速连击（&gt; 75 WPM）</text>
+  <text x="50" y="450" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" fill="#76838A">机器人切换星星眼并加速呼吸灯效</text>
+  <rect x="530" y="422" width="42" height="24" rx="12" fill="#161B1F"/>
+  <circle cx="560" cy="434" r="9" fill="#BFFC3D"/>
+
+  <line x1="50" y1="468" x2="574" y2="468" stroke="#EFF3F1" stroke-width="1"/>
+  <!-- Rule Row 2 -->
+  <text x="50" y="494" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#161B1F">回车键爆发反馈</text>
+  <text x="50" y="512" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" fill="#76838A">敲击 Enter 时底座触发青柠光波脉冲</text>
+  <rect x="530" y="484" width="42" height="24" rx="12" fill="#161B1F"/>
+  <circle cx="560" cy="496" r="9" fill="#BFFC3D"/>
+
+  <line x1="50" y1="530" x2="574" y2="530" stroke="#EFF3F1" stroke-width="1"/>
+  <!-- Rule Row 3 -->
+  <text x="50" y="556" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#161B1F">连续输入 45 分钟休息提醒</text>
+  <rect x="530" y="542" width="42" height="24" rx="12" fill="#DCE3E7"/>
+  <circle cx="542" cy="554" r="9" fill="#FFFFFF"/>
+
+  <!-- RIGHT COLUMN: Live Robot Screen Preview (x=614, w=318) -->
+  <rect x="614" y="138" width="318" height="434" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="636" y="168" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">机器人圆屏实时预览</text>
+  <rect x="852" y="150" width="58" height="22" rx="11" fill="#F2F6F4"/>
+  <text x="863" y="165" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="600" fill="#4C585F">同步中</text>
+
+  <!-- Dark stage box -->
+  <rect x="636" y="186" width="274" height="224" rx="14" fill="#141C19"/>
+  <!-- Circular Watcher Screen inside -->
+  <circle cx="773" cy="298" r="84" fill="url(#dialGlow)" stroke="#293A32" stroke-width="4"/>
+  <!-- Happy glowing green Watcher waveform eyes reacting to typing -->
+  <g fill="#BFFC3D">
+    <rect x="722" y="286" width="7" height="24" rx="3.5"/>
+    <rect x="733" y="274" width="7" height="40" rx="3.5"/>
+    <rect x="744" y="270" width="7" height="46" rx="3.5"/>
+    <rect x="755" y="282" width="7" height="30" rx="3.5"/>
+
+    <rect x="784" y="282" width="7" height="30" rx="3.5"/>
+    <rect x="795" y="270" width="7" height="46" rx="3.5"/>
+    <rect x="806" y="274" width="7" height="40" rx="3.5"/>
+    <rect x="817" y="286" width="7" height="24" rx="3.5"/>
+  </g>
+  <!-- Sparkle star -->
+  <path d="M812 246 L815 253 L822 256 L815 259 L812 266 L809 259 L802 256 L809 253 Z" fill="#BFFC3D"/>
+  <!-- Mini WPM readout on round screen -->
+  <text x="773" y="348" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#7CE39C">86 WPM · COMBO ×32</text>
+
+  <!-- Interactive keycap preview strip below stage -->
+  <text x="636" y="438" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#4C585F">最近触发按键</text>
+  <g font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="636" y="452" width="44" height="36" rx="8" fill="#F4F7F6" stroke="#DFE6E3"/>
+    <text x="658" y="475" fill="#4C585F">⌘</text>
+    <rect x="688" y="452" width="44" height="36" rx="8" fill="#F4F7F6" stroke="#DFE6E3"/>
+    <text x="710" y="475" fill="#4C585F">K</text>
+    <rect x="740" y="452" width="44" height="36" rx="8" fill="#EDF8F3" stroke="#96DFBF"/>
+    <text x="762" y="475" fill="#137A54">J</text>
+    <rect x="792" y="452" width="118" height="36" rx="8" fill="#161B1F"/>
+    <text x="851" y="475" fill="#BFFC3D">ENTER ↵</text>
+  </g>
+
+  <!-- Sensitivity slider -->
+  <text x="636" y="520" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#4C585F">灯光响应灵敏度</text>
+  <text x="910" y="520" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#16805A">78%</text>
+  <rect x="636" y="534" width="274" height="8" rx="4" fill="#EAF0ED"/>
+  <rect x="636" y="534" width="212" height="8" rx="4" fill="url(#tbGrad)"/>
+  <circle cx="848" cy="538" r="8" fill="#FFFFFF" stroke="#16805A" stroke-width="2.5"/>
+</svg>

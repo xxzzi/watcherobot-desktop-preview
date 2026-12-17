@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="dpGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56B4D8"/>
+      <stop offset="100%" stop-color="#92E61E"/>
+    </linearGradient>
+    <radialGradient id="petScreenBg" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#1E2A3A"/>
+      <stop offset="100%" stop-color="#0E151F"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Desktop Companion Canvas -->
+  <rect width="960" height="600" fill="#F5F7F6"/>
+
+  <!-- Top Bar -->
+  <rect width="960" height="58" fill="#FFFFFF"/>
+  <line x1="0" y1="58" x2="960" y2="58" stroke="#E6ECE9" stroke-width="1"/>
+  <rect x="28" y="14" width="30" height="30" rx="8" fill="#E89A1C"/>
+  <circle cx="43" cy="30" r="8" fill="#FFFFFF"/>
+  <circle cx="40" cy="29" r="1.5" fill="#161B1F"/>
+  <circle cx="46" cy="29" r="1.5" fill="#161B1F"/>
+  <text x="68" y="28" font-family="PingFang SC, Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#161B1F">桌宠副屏</text>
+  <text x="68" y="42" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#8A969C" letter-spacing="0.8">WATCHER / DESK PET DISPLAY</text>
+
+  <!-- Topbar right status -->
+  <rect x="692" y="16" width="148" height="26" rx="13" fill="#EDF8F3" stroke="#C8E9DA"/>
+  <circle cx="706" cy="29" r="3.5" fill="#1B9E6E"/>
+  <text x="716" y="33" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" font-weight="600" fill="#137A54">USB 副屏投射中 · 30FPS</text>
+  <rect x="850" y="16" width="82" height="26" rx="13" fill="#F3F6F5" stroke="#E3E9E6"/>
+  <text x="870" y="33" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#4C585F">COM5</text>
+
+  <!-- Header -->
+  <text x="28" y="96" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="22" font-weight="700" fill="#161B1F">桌宠圆屏投射控制台</text>
+  <text x="28" y="117" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" fill="#6B777F">将电脑上的互动桌宠实时同步至小沃圆形屏幕，支持摸头反馈与状态跟随。</text>
+  <rect x="814" y="80" width="118" height="34" rx="10" fill="#161B1F"/>
+  <text x="873" y="101" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">暂停投屏</text>
+
+  <!-- LEFT COLUMN: Pet Selector & Projection Settings (x=28, w=568) -->
+  <rect x="28" y="138" width="568" height="222" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="50" y="168" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">选择桌宠角色</text>
+  <text x="574" y="168" text-anchor="end" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" fill="#76838A">配套固件 v0.3.4 已就绪</text>
+
+  <!-- Pet Card 1 (Selected) -->
+  <rect x="50" y="186" width="166" height="152" rx="12" fill="#EDF8F3" stroke="#7AD3B1" stroke-width="1.5"/>
+  <circle cx="133" cy="244" r="34" fill="#182230"/>
+  <!-- Mini pixel cat face -->
+  <polygon points="113,234 117,219 127,228" fill="#F4F8FB"/>
+  <polygon points="153,234 149,219 139,228" fill="#F4F8FB"/>
+  <circle cx="133" cy="248" r="22" fill="#F4F8FB"/>
+  <circle cx="125" cy="246" r="3" fill="#161B1F"/>
+  <circle cx="141" cy="246" r="3" fill="#161B1F"/>
+  <path d="M129 254 Q133 258 137 254" stroke="#161B1F" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <text x="133" y="302" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="700" fill="#161B1F">团子小猫</text>
+  <text x="133" y="320" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="600" fill="#137A54">● 当前投屏</text>
+
+  <!-- Pet Card 2 -->
+  <rect x="229" y="186" width="166" height="152" rx="12" fill="#F8FAFA" stroke="#E5ECE8"/>
+  <circle cx="312" cy="244" r="34" fill="#1F242B"/>
+  <circle cx="312" cy="246" r="21" fill="#F2B857"/>
+  <circle cx="304" cy="244" r="2.8" fill="#161B1F"/>
+  <circle cx="320" cy="244" r="2.8" fill="#161B1F"/>
+  <ellipse cx="312" cy="252" rx="5" ry="3.5" fill="#FFFFFF"/>
+  <text x="312" y="302" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="700" fill="#161B1F">电子柴犬</text>
+  <text x="312" y="320" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="10.5" fill="#7D8990">点击切换</text>
+
+  <!-- Pet Card 3 -->
+  <rect x="408" y="186" width="166" height="152" rx="12" fill="#F8FAFA" stroke="#E5ECE8"/>
+  <circle cx="491" cy="244" r="34" fill="#141C19"/>
+  <rect x="475" y="236" width="10" height="18" rx="5" fill="#BFFC3D"/>
+  <rect x="497" y="236" width="10" height="18" rx="5" fill="#BFFC3D"/>
+  <text x="491" y="302" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="700" fill="#161B1F">像素小沃</text>
+  <text x="491" y="320" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="10.5" fill="#7D8990">点击切换</text>
+
+  <!-- Card 2: Display & Capture Controls -->
+  <rect x="28" y="376" width="568" height="196" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="50" y="406" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">投屏参数与交互设置</text>
+
+  <text x="50" y="442" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#161B1F">圆屏自适应居中裁切</text>
+  <text x="50" y="460" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" fill="#76838A">自动追踪桌宠窗口并等比缩放至 412×412 圆屏</text>
+  <rect x="530" y="432" width="42" height="24" rx="12" fill="#161B1F"/>
+  <circle cx="560" cy="444" r="9" fill="#BFFC3D"/>
+
+  <line x1="50" y1="478" x2="574" y2="478" stroke="#EFF3F1" stroke-width="1"/>
+  <text x="50" y="506" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#161B1F">轻触机身互动响应</text>
+  <text x="50" y="524" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="11.5" fill="#76838A">轻拍机器人机头时触发桌宠撒娇与爱心气泡</text>
+  <rect x="530" y="496" width="42" height="24" rx="12" fill="#161B1F"/>
+  <circle cx="560" cy="508" r="9" fill="#BFFC3D"/>
+
+  <line x1="50" y1="540" x2="574" y2="540" stroke="#EFF3F1" stroke-width="1"/>
+  <text x="50" y="560" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" fill="#6B777F">目标帧率：30 FPS · USB 带宽占用 1.8 MB/s</text>
+
+  <!-- RIGHT COLUMN: Live Circular Projection Monitor (x=614, w=318) -->
+  <rect x="614" y="138" width="318" height="434" rx="16" fill="#FFFFFF" stroke="#E5ECE8"/>
+  <text x="636" y="168" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700" fill="#161B1F">圆屏实时画面</text>
+  <rect x="838" y="150" width="72" height="22" rx="11" fill="#EDF8F3"/>
+  <text x="850" y="165" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="10.5" font-weight="600" fill="#137A54">USB 直连</text>
+
+  <rect x="636" y="186" width="274" height="242" rx="14" fill="#121922"/>
+  <!-- Round OLED preview -->
+  <circle cx="773" cy="307" r="90" fill="url(#petScreenBg)" stroke="#2A3A4E" stroke-width="4"/>
+  <!-- Top pill inside OLED -->
+  <rect x="735" y="232" width="76" height="20" rx="10" fill="#233C63"/>
+  <text x="773" y="245" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="9.5" font-weight="600" fill="#B8D7FF">USB 桌宠副屏</text>
+  <!-- Cute white cat on OLED -->
+  <polygon points="732,296 742,262 762,282" fill="#F4F8FB"/>
+  <polygon points="814,296 804,262 784,282" fill="#F4F8FB"/>
+  <circle cx="773" cy="316" r="44" fill="#F4F8FB"/>
+  <circle cx="757" cy="311" r="5" fill="#161B1F"/>
+  <circle cx="789" cy="311" r="5" fill="#161B1F"/>
+  <ellipse cx="745" cy="322" rx="6" ry="3.5" fill="#FFB3C1" fill-opacity="0.7"/>
+  <ellipse cx="801" cy="322" rx="6" ry="3.5" fill="#FFB3C1" fill-opacity="0.7"/>
+  <path d="M766 324 Q773 331 780 324" stroke="#161B1F" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Quick interaction buttons below -->
+  <text x="636" y="456" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#4C585F">快捷互动指令</text>
+  <rect x="636" y="470" width="84" height="34" rx="9" fill="#F3F6F5" stroke="#E2E8E5"/>
+  <text x="678" y="491" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#161B1F">摸摸头</text>
+  <rect x="731" y="470" width="84" height="34" rx="9" fill="#F3F6F5" stroke="#E2E8E5"/>
+  <text x="773" y="491" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#161B1F">投喂</text>
+  <rect x="826" y="470" width="84" height="34" rx="9" fill="#F3F6F5" stroke="#E2E8E5"/>
+  <text x="868" y="491" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#161B1F">午睡</text>
+
+  <!-- Brightness bar -->
+  <text x="636" y="532" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="600" fill="#4C585F">副屏亮度</text>
+  <text x="910" y="532" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#16805A">85%</text>
+  <rect x="636" y="544" width="274" height="8" rx="4" fill="#EAF0ED"/>
+  <rect x="636" y="544" width="232" height="8" rx="4" fill="url(#dpGrad)"/>
+  <circle cx="868" cy="548" r="8" fill="#FFFFFF" stroke="#16805A" stroke-width="2.5"/>
+</svg>

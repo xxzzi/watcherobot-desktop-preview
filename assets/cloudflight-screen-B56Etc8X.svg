@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="skyHud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1829"/>
+      <stop offset="56%" stop-color="#143252"/>
+      <stop offset="100%" stop-color="#1C4669"/>
+    </linearGradient>
+    <linearGradient id="ringLime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56B4D8"/>
+      <stop offset="100%" stop-color="#BFFC3D"/>
+    </linearGradient>
+    <clipPath id="roundDial">
+      <circle cx="256" cy="256" r="246"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundDial)">
+    <!-- Deep OLED aviation sky background -->
+    <rect width="512" height="512" fill="url(#skyHud)"/>
+
+    <!-- Subtle radar arcs & horizon grid -->
+    <circle cx="256" cy="256" r="210" stroke="#56B4D8" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="256" cy="256" r="148" stroke="#56B4D8" stroke-opacity="0.14" stroke-width="1.5"/>
+    <line x1="64" y1="274" x2="448" y2="274" stroke="#8BD3EF" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="10 8"/>
+
+    <!-- Stylized geometric cloud deck at lower horizon -->
+    <g fill="#26547C" fill-opacity="0.72">
+      <circle cx="110" cy="368" r="56"/>
+      <circle cx="176" cy="382" r="64"/>
+      <circle cx="264" cy="390" r="72"/>
+      <circle cx="352" cy="378" r="62"/>
+      <circle cx="416" cy="364" r="52"/>
+      <rect x="0" y="378" width="512" height="140"/>
+    </g>
+    <g fill="#193A58" fill-opacity="0.88">
+      <circle cx="94" cy="412" r="54"/>
+      <circle cx="192" cy="426" r="68"/>
+      <circle cx="310" cy="422" r="66"/>
+      <circle cx="414" cy="410" r="58"/>
+      <rect x="0" y="420" width="512" height="100"/>
+    </g>
+
+    <!-- Target flight checkpoint ring ahead -->
+    <ellipse cx="256" cy="196" rx="54" ry="54" stroke="url(#ringLime)" stroke-width="5" stroke-dasharray="18 8"/>
+    <ellipse cx="256" cy="196" rx="34" ry="34" stroke="#BFFC3D" stroke-opacity="0.35" stroke-width="2"/>
+
+    <!-- Top HUD telemetry -->
+    <text x="256" y="76" text-anchor="middle" font-family="Inter, monospace" font-size="17" font-weight="700" fill="#7CD3F0" letter-spacing="2">CLOUDFLIGHT</text>
+    <text x="256" y="106" text-anchor="middle" font-family="Inter, monospace" font-size="22" font-weight="800" fill="#FFFFFF">SCORE 02480</text>
+
+    <!-- Left & Right HUD Attitude Scales -->
+    <g font-family="Inter, monospace" font-size="13" font-weight="700" fill="#8CCCE6">
+      <text x="64" y="248">SPD</text>
+      <text x="64" y="268" fill="#BFFC3D" font-size="16">94</text>
+      <text x="448" y="248" text-anchor="end">ALT</text>
+      <text x="448" y="268" text-anchor="end" fill="#BFFC3D" font-size="16">1280</text>
+    </g>
+
+    <!-- Pitch ladder marks -->
+    <g stroke="#8BD3EF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+      <line x1="158" y1="226" x2="182" y2="226"/>
+      <line x1="330" y1="226" x2="354" y2="226"/>
+      <line x1="148" y1="256" x2="174" y2="256"/>
+      <line x1="338" y1="256" x2="364" y2="256"/>
+    </g>
+
+    <!-- Clean geometric aircraft sprite (Watcher arcade glider) -->
+    <g transform="translate(256, 294)">
+      <!-- Wing trails -->
+      <path d="M-74 8 Q-92 48 -114 96" stroke="#BFFC3D" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M74 8 Q92 48 114 96" stroke="#BFFC3D" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+      <!-- Main wings -->
+      <path d="M0 -34 L82 6 L74 18 L12 4 L0 36 L-12 4 L-74 18 L-82 6 Z" fill="#F4F8FB"/>
+      <!-- Accent wing stripes -->
+      <path d="M-56 0 L-38 -8 L-34 8 L-52 13 Z" fill="#FF6B4A"/>
+      <path d="M56 0 L38 -8 L34 8 L52 13 Z" fill="#FF6B4A"/>
+      <!-- Cockpit & Fuselage -->
+      <ellipse cx="0" cy="-6" rx="11" ry="24" fill="#18324A"/>
+      <ellipse cx="0" cy="-10" rx="6" ry="12" fill="#7CD3F0"/>
+      <!-- Tail -->
+      <path d="M-24 26 L24 26 L18 36 L-18 36 Z" fill="#FF6B4A"/>
+    </g>
+
+    <!-- Bottom control cue pill -->
+    <rect x="164" y="424" width="184" height="28" rx="14" fill="#0B1624" fill-opacity="0.72" stroke="#3B688A"/>
+    <text x="256" y="443" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600" fill="#B8DFF2">滚轮转向 · 轻触加速</text>
+  </g>
+</svg>
